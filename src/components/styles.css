@@ -1,0 +1,223 @@
+/* ------------------------
+   GLOBAL STYLES
+-------------------------*/
+
+body{
+  margin:0;
+  width: 100vw;
+  font-family: Arial, sans-serif;
+  background:#f7f7f7;
+  color:#222;
+}
+
+/* ------------------------
+   HEADER / NAVBAR
+-------------------------*/
+
+.header{
+  background:#222;
+  color:white;
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header h1{
+  margin:5px 0 10px;
+  letter-spacing:1px;
+}
+
+.header nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.header nav a:hover{
+  color:#00e5ff;
+}
+
+/* ------------------------
+   SECTIONS
+-------------------------*/
+
+.section{
+  padding:60px 20px;
+  text-align:center;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  font-size:30px;
+  margin-bottom:15px;
+}
+
+.section p{
+  max-width:650px;
+  margin:auto;
+  line-height:1.6;
+}
+
+/* ------------------------
+   PROFILE IMAGE
+-------------------------*/
+
+.profile-img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:15px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* ------------------------
+   SKILLS
+-------------------------*/
+
+.skills{
+  list-style:none;
+  padding:0;
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.skills li{
+  background:#333;
+  color:white;
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:14px;
+  transition:0.2s ease;
+}
+
+.skills li:hover{
+  background:black;
+  transform:scale(1.05);
+}
+
+/* ------------------------
+   PROJECT CARDS
+-------------------------*/
+
+.projects-grid{
+  margin-top:25px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#f0f0f0;
+  margin:10px auto;
+  padding:15px;
+  max-width:320px;
+  border-radius:10px;
+  box-shadow:0 8px 15px rgba(0,0,0,0.12);
+  transition:0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.18);
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-bottom:8px;
+}
+
+.card h3{
+  margin:6px 0;
+}
+
+/* ------------------------
+   FORMS
+-------------------------*/
+
+form{
+  max-width:350px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+input,
+textarea{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid gray;
+}
+
+input:focus,
+textarea:focus{
+  outline:none;
+  border-color:#00e5ff;
+}
+
+/* ------------------------
+   BUTTON
+-------------------------*/
+
+button{
+  background:#222;
+  color:white;
+  padding:10px;
+  border:none;
+  cursor:pointer;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#00e5ff;
+  color:black;
+}
+
+/* ------------------------
+   FOOTER
+-------------------------*/
+
+.footer{
+  background:#222;
+  color:white;
+  padding:10px;
+  text-align:center;
+  margin-top:40px;
+}
+
+/* ------------------------
+   RESPONSIVE
+-------------------------*/
+
+@media(max-width:768px){
+
+  .header nav a{
+    display:inline-block;
+    margin:5px;
+  }
+
+  .section{
+    padding:35px 15px;
+  }
+
+  .section h2{
+    font-size:26px;
+  }
+
+  .card{
+    max-width:100%;
+  }
+
+}
